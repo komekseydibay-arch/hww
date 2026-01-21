@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Shortly URL shortening API Challenge</title>
+
+</head>
+<body>
+ <div class="container flex flex-col justify-center items-center xl:flex xl:flex-col xl:justify-center xl:items-center xl:ml-9">
+  <div class="top flex flex-col xl:flex ">
+    <div class="flex justify-between p-8">
+    <img src="images/logo.svg" alt="">
+    <img src="images/icon-hamburger.svg" alt="">
+    </div>
+    <div class="xl:flex flex-row-reverse justify-center items-center">
+    <img class="overflow-hidden -mr-[290px]" src="images/illustration-working.svg" alt="">
+    <div class="flex flex-col gap-5 mt-8">
+    <h1 class="font-bold text-4xl text-purple-950 xl:text-6xl  xl:w-[630px]">More than just shorter links</h1>
+    <p class="w-64 text-gray-400 xl:text-lg xl:w-96">Build your brand’s recognition and get detailed insights 
+  on how your links are performing.</p>
+  <button class="text-white bg-blue-400 rounded-full w-32 h-10 font-semibold xl:text-lg xl:w-72 xl:h-16">Get Started</button>
+  </div>
+  </div>
+  </div>
+  
+  <div class="h-48 w-11/12 rounded-md
+   mt-14 flex flex-col items-center gap-6
+    justify-center text-center bg-purple-950
+     bg-[url(images/bg-shorten-mobile.svg)] xl:bg-[url(images/bg-shorten-desktop.svg)] ">
+    <input class="bg-white text-xl h-15 w-72 border-[1px] border-gray-500 flex text-center items-center rounded-md" type="search" placeholder="Shorten a link here...">
+    <button class="text-white text-xl bg-blue-400 rounded-md w-72 h-15 font-semibold">Shorten It!</button>
+  </div>
+  <div class="flex flex-col items-center text-center mt-10 bg-gray-200 w-screen">
+    <h2 class="font-bold text-3xl text-purple-950 xl:text-6xl ">Advanced Statistics</h2>
+    <p  class="w-64 text-gray-400 mt-4 xl:text-lg xl:w-96">  Track how your links are performing across the web with our 
+  advanced statistics dashboard.</p>
+  <div class="xl:flex gap-10 pb-10">
+  <div class="box flex flex-col items-center gap-5 bg-white rounded-md pb-7 mt-10 xl:h-64 xl:p-3 xl:mt-2">
+    <img src="images/icon-brand-recognition.svg" alt="">
+    <h2 class="font-bold text-3xl text-purple-950">Brand Recognition</h2>
+    <p  class="w-64 text-gray-400">Boost your brand recognition with each click. Generic links don’t 
+  mean a thing. Branded links help instil confidence in your content.</p>
+  </div>
+  <div class="box flex flex-col items-center gap-5 bg-white rounded-md pb-7 mt-10 xl:h-64 xl:p-3 xl:mt-4">
+    <img src="images/icon-detailed-records.svg" alt="">
+    <h2 class="font-bold text-3xl text-purple-950">Detailed Records</h2>
+    <p  class="w-64 text-gray-400">  Gain insights into who is clicking your links. Knowing when and where 
+  people engage with your content helps inform better decisions.</p>
+  </div>
+  <div class="box flex flex-col items-center gap-5 bg-white rounded-md pb-7 xl:h-64 xl:p-3 xl:mt-6">
+    <img src="images/icon-fully-customizable.svg" alt="">
+    <h2 class="font-bold text-3xl text-purple-950"> Fully Customizable</h2>
+    <p  class="w-64 text-gray-400"> Improve brand awareness and content discoverability through customizable 
+  links, supercharging audience engagement.</p>
+  </div>
+  </div>
+  
+  </div>
+  <div class="pt-10 pb-10 w-full flex flex-col gap-7 justify-center items-center
+   bg-purple-950 bg-[url(images/bg-boost-mobile.svg)] xl:bg-[url(images/bg-boost-desktop.svg)]
+   xl:p-10 xl:gap-10 xl:w-screen">
+  <h2 class="font-bold text-3xl text-white xl:text-5xl">Boost your links today</h2>
+  <button class="text-white bg-blue-400 rounded-full w-32 h-10 font-semibold xl:text-lg xl:w-72 xl:h-16 ">Get Started</button>
+  </div>
+  <footer class="flex flex-col gap-7 items-center justify-center bg-gray-800 w-full xl:w-screen xl:flex-row xl:items-start xl:p-10 xl:gap-24">
+    <h2 class="font-bold text-3xl text-white xl:text-5xl">Shortly</h2>
+    <div class="box text-center flex flex-col xl:gap-7">
+      <h3 class="font-semibold text-lg text-white xl:text-2xl">Features</h3>
+      <div class="flex flex-col xl:gap-3">
+        <p class=" text-white xl:text-lg">Link Shortening</p>
+        <p class=" text-white xl:text-lg">Branded Links</p>
+        <p class=" text-white xl:text-lg">Analytics</p>
+      </div>
+    </div>
+    <div class="box text-center flex flex-col xl:gap-7">
+      <h3 class="font-semibold text-lg text-white xl:text-2xl">Resources</h3>
+      <div class="flex-col xl:gap-3">
+        <p class=" text-white xl:text-lg">Blog</p>
+        <p class=" text-white xl:text-lg">Developers</p>
+        <p class=" text-white xl:text-lg">Support</p>
+      </div>
+    </div>
+    <div class="box text-center flex flex-col xl:gap-7">
+      <h3 class="font-semibold text-lg text-white">Company</h3>
+      <div class="flex-col xl:gap-3">
+        <p class=" text-white xl:text-lg">About</p>
+        <p class=" text-white xl:text-lg">Our Team</p>
+        <p class=" text-white xl:text-lg">Careers</p>
+      </div>
+    </div>
+    <div class="icons flex gap-3">
+      <img src="images/icon-facebook.svg" alt="">
+      <img src="images/icon-twitter.svg" alt="">
+      <img src="images/icon-pinterest.svg" alt="">
+      <img src="images/icon-instagram.svg" alt="">
+    </div>
+  </footer>
+ </div>
+
+  </div>
+</body>
+</html>
